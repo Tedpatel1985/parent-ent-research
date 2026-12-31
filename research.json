@@ -6,6 +6,77 @@
   "last_update": "2026-12-31T05:09:51.645Z",
   "summaries": [
     {
+      "pmid": "43172768",
+      "title": "Long-term surgery rates after intranasal sprays for sleep-disordered breathing in children: long-term follow-up of a randomised clinical trial",
+      "journal": "Archives of disease in childhood",
+      "published": "Dec 2026",
+      "type": "Randomised trial",
+      "topic": "sleep",
+      "doi": "10.1136/archdischild-2026-330733",
+      "sort_key": "2026-12",
+      "q": "If we try a nasal spray for snoring, will my child still need surgery?",
+      "found": "Possibly. In an Australian trial, about one in three children had surgery for their sleep breathing problem within three years, after trying a nasal spray for six weeks. It made no clear difference whether they used a steroid spray (33 in 100) or salt water (31 in 100). Children whose symptoms settled after six weeks were less likely to have surgery later, but this doesn't prove the spray was the reason.",
+      "harm": "The abstract doesn't report side effects.",
+      "unk": "Whether the sprays prevented any surgery. Every child used a spray, so some may have got better anyway.",
+      "ask": [
+        "Is it reasonable to try a spray before deciding on surgery?",
+        "When should we check whether it has helped?",
+        "Which signs mean my child should be seen sooner?"
+      ],
+      "who": "276 children aged 3 to 12 on specialist clinic waiting lists; 15 couldn't be followed up.",
+      "lo": 3,
+      "hi": 12.9,
+      "certainty": 2,
+      "why": "It was a well-designed randomised trial with long follow-up, but it had no group without a spray.",
+      "rated_by": "ours",
+      "bars": {
+        "t": "Had surgery within 3 years",
+        "m": 100,
+        "d": [
+          [
+            "Steroid spray",
+            33,
+            "33 in 100"
+          ],
+          [
+            "Salt-water spray",
+            31,
+            "31 in 100"
+          ]
+        ]
+      },
+      "approved_at": "2026-12-31T06:10:13.213Z",
+      "fingerprint": "ce2730506cfbdc39652d3d86fd85f79e8cbeaa28fd4c5ef42cf6af0ad5c6f540"
+    },
+    {
+      "pmid": "42579992",
+      "title": "Efficacy and safety of nasal saline irrigation for allergic rhinitis in children and adolescents: A systematic review and meta-analysis with GRADE assessment",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Sep 2026",
+      "type": "Review combining several studies",
+      "topic": "nose",
+      "doi": "10.1016/j.ijporl.2026.112973",
+      "sort_key": "2026-09",
+      "q": "Does rinsing the nose with salt water help children's hay fever?",
+      "found": "It may. In a review of seven studies, children who used salt-water rinses had milder nose symptoms than children who had usual treatment or no treatment. They may also have needed less antihistamine medicine, but that result is very uncertain. It wasn't clear whether rinses improved overall control of hay fever.",
+      "harm": "Side effects were minor and uncommon, such as an irritated nose. No serious safety problems were reported.",
+      "unk": "How big the benefit would be for your child, or which strength of salt water is best. The abstract doesn't say how young the children were. Many of the studies had weaknesses that can make a treatment look better than it is.",
+      "ask": [
+        "Would salt-water rinses suit my child?",
+        "Should we keep using my child's other hay fever treatment?",
+        "How do we rinse safely, and what water should we use?"
+      ],
+      "who": "462 people aged 18 or younger, in seven studies.",
+      "lo": 0,
+      "hi": 18,
+      "certainty": 1,
+      "why": "The review's authors rated the evidence on nose symptoms low certainty, and the other results very low.",
+      "rated_by": "authors",
+      "bars": null,
+      "approved_at": "2026-12-31T06:10:13.213Z",
+      "fingerprint": "7156f0f11ff691cb3af4b8aee834177defc77a7637aee1f3adec3ef8380e8577"
+    },
+    {
       "pmid": "37965944",
       "title": "Ventilation tubes (grommets) for otitis media with effusion (OME) in children",
       "journal": "The Cochrane database of systematic reviews",
@@ -529,16 +600,6 @@
       "sort_key": "2026-12"
     },
     {
-      "pmid": "43172768",
-      "title": "Long-term surgery rates after intranasal sprays for sleep-disordered breathing in children: long-term follow-up of a randomised clinical trial",
-      "journal": "Archives of disease in childhood",
-      "published": "Dec 2026",
-      "type": "Randomised trial",
-      "topic": "sleep",
-      "doi": "10.1136/archdischild-2026-330733",
-      "sort_key": "2026-12"
-    },
-    {
       "pmid": "43145125",
       "title": "BiZact™ versus cold steel dissection tonsillectomy in children and adolescents: A randomized pilot trial",
       "journal": "European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery",
@@ -996,16 +1057,6 @@
       "type": "Review of several studies",
       "topic": "sleep",
       "doi": "10.1016/j.anorl.2026.08.005",
-      "sort_key": "2026-09"
-    },
-    {
-      "pmid": "42579992",
-      "title": "Efficacy and safety of nasal saline irrigation for allergic rhinitis in children and adolescents: A systematic review and meta-analysis with GRADE assessment",
-      "journal": "International journal of pediatric otorhinolaryngology",
-      "published": "Sep 2026",
-      "type": "Review combining several studies",
-      "topic": "nose",
-      "doi": "10.1016/j.ijporl.2026.112973",
       "sort_key": "2026-09"
     },
     {
