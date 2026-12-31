@@ -1,0 +1,1500 @@
+{
+  "version": 1,
+  "title": "Parent ENT Research Tracker",
+  "tagline": "Monthly updated summaries for parents on the latest in ENT research",
+  "reviewer": "Prof. Nirmal Patel",
+  "last_update": "2026-12-30T22:29:04.742Z",
+  "summaries": [
+    {
+      "pmid": "37965944",
+      "title": "Ventilation tubes (grommets) for otitis media with effusion (OME) in children",
+      "journal": "The Cochrane database of systematic reviews",
+      "published": "Nov 2023",
+      "type": "Review of several studies",
+      "topic": "ear",
+      "doi": "10.1002/14651858.CD015215.pub2",
+      "sort_key": "2023-11",
+      "q": "Do grommets help children with glue ear?",
+      "found": "Grommets may clear the fluid sooner. In one small study, about 20 in 100 children with grommets still had glue ear at six months, compared with 68 in 100 without treatment. It isn't clear that hearing is better in the long run, because many children recover on their own.",
+      "harm": "A small number of children may be left with a hole in the eardrum. The studies couldn't say how often with confidence.",
+      "unk": "Which children benefit most. There was little information about children with conditions such as cleft palate.",
+      "ask": [
+        "Is my child's glue ear likely to clear by itself?",
+        "How much is it affecting hearing, speech or learning?",
+        "What happens if we wait?"
+      ],
+      "who": "2,888 children aged 6 months to 12 years, in 19 trials.",
+      "lo": 0.5,
+      "hi": 12,
+      "certainty": 0,
+      "why": "The review's authors rated most of the evidence very uncertain. The six-month result was rated low certainty.",
+      "rated_by": "authors",
+      "bars": {
+        "t": "Still had glue ear at 6 months",
+        "m": 100,
+        "d": [
+          [
+            "With grommets",
+            20.4,
+            "20 in 100"
+          ],
+          [
+            "No treatment",
+            68,
+            "68 in 100"
+          ]
+        ]
+      },
+      "approved_at": "2026-12-30T22:28:27.483Z",
+      "fingerprint": "cd2920f4b8386a2b39b5f1e2d050a92db8405cbd6de5eaebb21789dc7a9db4f2"
+    },
+    {
+      "pmid": "37965923",
+      "title": "Antibiotics for acute otitis media in children",
+      "journal": "The Cochrane database of systematic reviews",
+      "published": "Nov 2023",
+      "type": "Review of several studies",
+      "topic": "ear",
+      "doi": "10.1002/14651858.CD000219.pub5",
+      "sort_key": "2023-11",
+      "q": "Does my child need antibiotics for a middle ear infection?",
+      "found": "Antibiotics made no difference to pain in the first 24 hours. By two to three days, about 5 fewer children in every 100 had pain. Most ear infections in these studies got better without complications.",
+      "harm": "About 7 more children in every 100 had vomiting, diarrhoea or a rash because of antibiotics.",
+      "unk": "Whether waiting is right for your child. The trials were in high-income countries, and some children are at higher risk.",
+      "ask": [
+        "Is it safe to wait and watch, and for how long?",
+        "What signs mean we should come back?",
+        "What can we use for pain?"
+      ],
+      "who": "3,401 children in 13 trials against a dummy medicine. The abstract doesn't give an age range.",
+      "lo": 0,
+      "hi": 17.9,
+      "certainty": 3,
+      "why": "The review's authors rated the early pain and side-effect results high certainty.",
+      "rated_by": "authors",
+      "bars": {
+        "t": "Difference made by antibiotics, per 100 children",
+        "m": 10,
+        "d": [
+          [
+            "Fewer with pain at 2 to 3 days",
+            5,
+            "5"
+          ],
+          [
+            "More with side effects",
+            7.1,
+            "7"
+          ]
+        ]
+      },
+      "approved_at": "2026-12-30T22:28:27.483Z",
+      "fingerprint": "1b107c770e0074eff7f657628320738c00849a934b1cdf15dca5714852f4003d"
+    },
+    {
+      "pmid": "43160128",
+      "title": "Topical intranasal steroids versus watchful waiting for otitis media with effusion in children: A randomized controlled trial assessing hearing outcomes",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Jan 2027",
+      "type": "Randomised trial",
+      "topic": "ear",
+      "doi": "10.1016/j.ijporl.2026.113103",
+      "sort_key": "2027-01",
+      "q": "Can a steroid nasal spray help glue ear?",
+      "found": "In one trial, hearing improved more after six weeks of a steroid nasal spray than with waiting. At three months, 68 in 100 children had a normal middle ear pressure test, compared with 41 in 100 who waited. Earlier, better-designed trials found smaller effects, so this needs confirming.",
+      "harm": "About 7 in 100 children using the spray had minor side effects.",
+      "unk": "Whether the benefit lasts beyond three months. Families knew which treatment they were getting, which can affect results.",
+      "ask": [
+        "Would a spray be suitable for my child?",
+        "Does my child also have hay fever?",
+        "When should hearing be tested again?"
+      ],
+      "who": "120 children aged 3 to 12 at one centre; 110 were included in the results.",
+      "lo": 3,
+      "hi": 12,
+      "certainty": 1,
+      "why": "One centre, no dummy spray and short follow-up.",
+      "rated_by": "ours",
+      "bars": {
+        "t": "Normal middle ear test at 3 months",
+        "m": 100,
+        "d": [
+          [
+            "Steroid spray",
+            67.9,
+            "68 in 100"
+          ],
+          [
+            "Waiting",
+            40.7,
+            "41 in 100"
+          ]
+        ]
+      },
+      "approved_at": "2026-12-30T22:28:27.483Z",
+      "fingerprint": "2f16c882e9cb23e907da06d7e8d0620143a8b5aba8d53c0fe399034bb328393c"
+    },
+    {
+      "pmid": "38051326",
+      "title": "Adenotonsillectomy for Snoring and Mild Sleep Apnea in Children: A Randomized Clinical Trial",
+      "journal": "JAMA",
+      "published": "Dec 2023",
+      "type": "Randomised trial",
+      "topic": "sleep",
+      "doi": "10.1001/jama.2023.22114",
+      "sort_key": "2023-12",
+      "q": "Should tonsils come out for snoring or very mild sleep apnoea?",
+      "found": "After a year, surgery had not improved attention or thinking skills more than waiting. Children who had surgery did have better sleep symptoms, behaviour and quality of life. Breathing during sleep got worse in about 1 in 100 after surgery, compared with 13 in 100 who waited.",
+      "harm": "About 3 in 100 children had a serious problem linked to surgery.",
+      "unk": "What happens after the first year. It doesn't apply to children with more severe sleep apnoea.",
+      "ask": [
+        "How severe is my child's sleep problem?",
+        "Is a sleep study needed?",
+        "What are the risks of surgery, and of waiting?"
+      ],
+      "who": "458 children aged 3 to 12 in the United States.",
+      "lo": 3,
+      "hi": 12.9,
+      "certainty": 2,
+      "why": "A good-sized randomised trial, but the benefits were in secondary results.",
+      "rated_by": "ours",
+      "bars": {
+        "t": "Sleep breathing got worse within a year",
+        "m": 20,
+        "d": [
+          [
+            "Surgery",
+            1.3,
+            "1 in 100"
+          ],
+          [
+            "Waiting",
+            13.2,
+            "13 in 100"
+          ]
+        ]
+      },
+      "approved_at": "2026-12-30T22:28:27.483Z",
+      "fingerprint": "38a096f441a1b6cc5645df580283fbecbcd6be67b6c69dfdef6ebdf826a0d854"
+    },
+    {
+      "pmid": "41557344",
+      "title": "Intranasal Treatments for Children With Sleep-Disordered Breathing: The MIST+ Randomized Clinical Trial",
+      "journal": "JAMA pediatrics",
+      "published": "Mar 2026",
+      "type": "Randomised trial",
+      "topic": "sleep",
+      "doi": "10.1001/jamapediatrics.2025.5717",
+      "sort_key": "2026-03",
+      "q": "Can a nasal spray help my child's snoring?",
+      "found": "In an Australian trial, symptoms settled in about 30 in 100 children after six weeks of salt-water spray. For those still snoring, a steroid spray worked no better than more salt water: about 36 in 100 improved with either.",
+      "harm": "The abstract doesn't report side effects.",
+      "unk": "How many children would have improved with no spray at all, because every child used salt water first.",
+      "ask": [
+        "Is it reasonable to try salt-water spray first?",
+        "How long should we try it?",
+        "Which signs mean my child should be seen sooner?"
+      ],
+      "who": "150 children aged 3 to 12 on specialist clinic waiting lists; 93 went on to the comparison.",
+      "lo": 3,
+      "hi": 12,
+      "certainty": 1,
+      "why": "Well designed, but the comparison was small and the range of possible results was wide.",
+      "rated_by": "ours",
+      "bars": {
+        "t": "Symptoms settled in the second six weeks",
+        "m": 100,
+        "d": [
+          [
+            "Steroid spray",
+            35.6,
+            "36 in 100"
+          ],
+          [
+            "Salt-water spray",
+            36.4,
+            "36 in 100"
+          ]
+        ]
+      },
+      "approved_at": "2026-12-30T22:28:27.483Z",
+      "fingerprint": "136c957c52639a0a9499b9e762b311b5095c9cfd431ad3a9b4e66e19d9456855"
+    },
+    {
+      "pmid": "42552478",
+      "title": "Incidence and causes of unplanned acute care revisits after pediatric tonsillectomy with or without adenoidectomy: a systematic review",
+      "journal": "European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery",
+      "published": "Oct 2026",
+      "type": "Review of several studies",
+      "topic": "sleep",
+      "doi": "10.1007/s00405-026-10486-4",
+      "sort_key": "2026-10",
+      "q": "How often do children need to go back to hospital after tonsil surgery?",
+      "found": "About 10 in 100 children had an unplanned return for medical care within 30 days. Around 4 in 100 were readmitted to hospital and 1 in 100 needed another operation. Bleeding, not drinking enough and pain were the main reasons, mostly in the first two weeks.",
+      "harm": "Bleeding caused about a third of return visits. Any bleeding after tonsil surgery needs emergency care.",
+      "unk": "Your own child's risk, which depends on age, health and the type of surgery.",
+      "ask": [
+        "What should I do if there is any bleeding?",
+        "How do I keep my child drinking?",
+        "Who do I call after hours?"
+      ],
+      "who": "About 1.5 million children in 23 studies. The abstract doesn't give an age range.",
+      "lo": 0,
+      "hi": 17.9,
+      "certainty": 2,
+      "why": "Very large numbers, but rates varied between studies.",
+      "rated_by": "ours",
+      "bars": {
+        "t": "Within 30 days of surgery",
+        "m": 20,
+        "d": [
+          [
+            "Any unplanned return",
+            10.2,
+            "10 in 100"
+          ],
+          [
+            "Emergency visit",
+            7.8,
+            "8 in 100"
+          ],
+          [
+            "Readmitted",
+            3.7,
+            "4 in 100"
+          ],
+          [
+            "Another operation",
+            1,
+            "1 in 100"
+          ]
+        ]
+      },
+      "approved_at": "2026-12-30T22:28:27.483Z",
+      "fingerprint": "7e472ede757b954931449b628df0dc24b018b9a862b6d008fdf3dc5238972267"
+    },
+    {
+      "pmid": "37490085",
+      "title": "Identifying Children Likely to Benefit From Antibiotics for Acute Sinusitis: A Randomized Clinical Trial",
+      "journal": "JAMA",
+      "published": "Jul 2023",
+      "type": "Randomised trial",
+      "topic": "nose",
+      "doi": "10.1001/jama.2023.10854",
+      "sort_key": "2023-07",
+      "q": "Does green snot mean my child needs antibiotics?",
+      "found": "No, colour alone didn't show who would benefit. In children diagnosed with sinusitis, antibiotics shortened symptoms from about nine days to seven. Children without certain bacteria in their nose got much less benefit.",
+      "harm": "The abstract doesn't give side-effect rates. A separate review of six studies found diarrhoea was more common with antibiotics.",
+      "unk": "How to pick out these children in everyday care. The bacteria test used isn't routine.",
+      "ask": [
+        "Could this be a cold that will clear by itself?",
+        "What would make you suspect sinusitis?",
+        "What are the downsides of antibiotics?"
+      ],
+      "who": "510 children aged 2 to 11 in the United States.",
+      "lo": 2,
+      "hi": 11.9,
+      "certainty": 2,
+      "why": "A good-sized randomised trial, but in one country.",
+      "rated_by": "ours",
+      "bars": {
+        "t": "Average days until symptoms cleared",
+        "m": 10,
+        "d": [
+          [
+            "Antibiotics",
+            7,
+            "7 days"
+          ],
+          [
+            "Dummy medicine",
+            9,
+            "9 days"
+          ]
+        ]
+      },
+      "approved_at": "2026-12-30T22:28:27.483Z",
+      "fingerprint": "b7e53f8953048e197bfac660fa77e4fd263d66537c49ecd02fdd96b9004eaa32"
+    },
+    {
+      "pmid": "40675325",
+      "title": "Intranasal Treatments for Allergic Rhinitis in Preschool- and School-Age Children: Network Meta-Analysis",
+      "journal": "The journal of allergy and clinical immunology. In practice",
+      "published": "Oct 2025",
+      "type": "Review combining several studies",
+      "topic": "nose",
+      "doi": "10.1016/j.jaip.2025.07.004",
+      "sort_key": "2025-10",
+      "q": "Do nasal sprays work for children's hay fever?",
+      "found": "Yes. Steroid sprays, antihistamine sprays and sprays combining both all eased nose symptoms better than a dummy spray. The best type depended on whether symptoms were seasonal or all year round.",
+      "harm": "The review found no important safety differences between the sprays.",
+      "unk": "Which spray is best for your child. The benefit for nose symptoms seemed smaller than in adults.",
+      "ask": [
+        "Which type of spray suits my child's symptoms?",
+        "How do we use it properly?",
+        "How long before we should notice a change?"
+      ],
+      "who": "12,168 people under 18, in 31 trials.",
+      "lo": 0,
+      "hi": 17.9,
+      "certainty": 2,
+      "why": "The review's authors rated most comparisons moderate or high certainty.",
+      "rated_by": "authors",
+      "bars": null,
+      "approved_at": "2026-12-30T22:28:27.483Z",
+      "fingerprint": "b79038308edb185e4ef524fd58b38b6e0413155c21ea20ae4ade0da79a4dad74"
+    },
+    {
+      "pmid": "42617693",
+      "title": "As-needed vs regular intranasal corticosteroid therapy in pediatric perennial allergic rhinitis: A randomized double-dummy trial",
+      "journal": "Annals of allergy, asthma & immunology : official publication of the American College of Allergy, Asthma, & Immunology",
+      "published": "Jan 2027",
+      "type": "Randomised trial",
+      "topic": "nose",
+      "doi": "10.1016/j.anai.2026.08.010",
+      "sort_key": "2027-01",
+      "q": "Does a hay fever spray have to be used every day?",
+      "found": "Daily use of a steroid spray worked better at some early checks. By eight weeks, there was no clear difference in symptoms between daily use and use only when needed. Children in the as-needed group used less medicine overall.",
+      "harm": "Side effects were similar overall, but nosebleeds were seen only in the as-needed group.",
+      "unk": "Whether this holds beyond eight weeks or for seasonal hay fever.",
+      "ask": [
+        "Should my child use the spray daily or only when needed?",
+        "How do we avoid nosebleeds?",
+        "When should we review it?"
+      ],
+      "who": "70 children aged 6 to 18 with year-round symptoms; 68 finished.",
+      "lo": 6,
+      "hi": 18,
+      "certainty": 1,
+      "why": "A careful trial, but small and short.",
+      "rated_by": "ours",
+      "bars": null,
+      "approved_at": "2026-12-30T22:28:27.483Z",
+      "fingerprint": "96f595d52e41d1a22cf1dcf159d4c3f5745de948953febd6a797631da6524b67"
+    },
+    {
+      "pmid": "41056645",
+      "title": "Topical nasal steroids for adenoid hypertrophy in children: A systematic review and meta-analysis",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Nov 2025",
+      "type": "Review combining several studies",
+      "topic": "nose",
+      "doi": "10.1016/j.ijporl.2025.112580",
+      "sort_key": "2025-11",
+      "q": "Can a nasal spray help my child's blocked nose from big adenoids?",
+      "found": "Yes, it may. In a review of 16 studies, steroid nasal sprays eased blocked noses and shrank large adenoids more than the comparison treatments did. Fewer children using the sprays went on to have their adenoids removed.",
+      "harm": "The abstract doesn't report side effects.",
+      "unk": "How long the benefit lasts once the spray stops, or which children will still need surgery.",
+      "ask": [
+        "Are large adenoids causing my child's blocked nose?",
+        "Is a spray worth trying first, and for how long?",
+        "Which signs mean surgery should be considered?"
+      ],
+      "who": "1,156 children in 16 studies. The abstract doesn't give an age range.",
+      "lo": 0,
+      "hi": 17.9,
+      "certainty": 1,
+      "why": "The studies varied, and the surgery results look unusual.",
+      "rated_by": "ours",
+      "bars": null,
+      "approved_at": "2026-12-30T22:28:27.483Z",
+      "fingerprint": "579bed61231a3e21c94dd34fb7a9d5c0aecdf8bd98b7866a6504be26c7f7cc2b"
+    },
+    {
+      "pmid": "33691678",
+      "title": "Effects of mouth breathing on facial skeletal development in children: a systematic review and meta-analysis",
+      "journal": "BMC oral health",
+      "published": "Mar 2021",
+      "type": "Review combining several studies",
+      "topic": "nose",
+      "doi": "10.1186/s12903-021-01458-7",
+      "sort_key": "2021-03",
+      "q": "Can mouth breathing affect my child's teeth and face?",
+      "found": "There is a link. On average, children who breathed through their mouths had jaws set slightly further back, front teeth that tipped forward and a narrower airway than children who breathed through their noses.",
+      "harm": "This review compared children and didn't test a treatment, so it doesn't report side effects.",
+      "unk": "Whether mouth breathing causes these changes, or whether treating a blocked nose prevents them.",
+      "ask": [
+        "Why is my child breathing through their mouth?",
+        "Should we see an ENT surgeon, a dentist or an orthodontist?",
+        "Do the teeth or jaws need checking now?"
+      ],
+      "who": "Children under 18, in 10 studies. The abstract doesn't give the total number.",
+      "lo": 0,
+      "hi": 17.9,
+      "certainty": 1,
+      "why": "The studies compared groups of children, so they can't prove cause and effect.",
+      "rated_by": "ours",
+      "bars": null,
+      "approved_at": "2026-12-30T22:28:27.483Z",
+      "fingerprint": "21b769cf7060513a0d878fa6fb1fb917512bb52a22666128c3eaa6febbfdb836"
+    },
+    {
+      "pmid": "37820534",
+      "title": "Orthodontic appliances for the treatment of pediatric obstructive sleep apnea: A systematic review and network meta-analysis",
+      "journal": "Sleep medicine reviews",
+      "published": "Dec 2023",
+      "type": "Review combining several studies",
+      "topic": "sleep",
+      "doi": "10.1016/j.smrv.2023.101855",
+      "sort_key": "2023-12",
+      "q": "Can orthodontic treatment help my child's sleep apnoea?",
+      "found": "Some types may help. Devices that bring the lower jaw forward reduced breathing pauses by about two an hour. Widening the upper jaw didn't clearly help on its own, but did when combined with removing the tonsils and adenoids.",
+      "harm": "The abstract doesn't report side effects.",
+      "unk": "Which children benefit most, how long it lasts, or whether it can replace surgery.",
+      "ask": [
+        "Does my child have a jaw or bite problem that needs treatment anyway?",
+        "Should the tonsils and adenoids be checked first?",
+        "How would we know if it's working?"
+      ],
+      "who": "595 people under 18, in 11 studies.",
+      "lo": 0,
+      "hi": 17.9,
+      "certainty": 1,
+      "why": "There were few studies, some weren't randomised, and other reviews disagree.",
+      "rated_by": "ours",
+      "bars": null,
+      "approved_at": "2026-12-30T22:28:27.483Z",
+      "fingerprint": "0b3fd0dfa6220ddd80668019192085afb20015b14c761747ea5a95ce448a0aa3"
+    }
+  ],
+  "unreviewed": [
+    {
+      "pmid": "43142795",
+      "title": "Beyond mean outcomes: a randomized-trial meta-analysis of child-level clinical states after adenotonsillar surgery versus watchful waiting in nonsevere pediatric sleep-disordered breathing",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Jan 2027",
+      "type": "Review combining several studies",
+      "topic": "sleep",
+      "doi": "10.1016/j.ijporl.2026.113100",
+      "sort_key": "2027-01"
+    },
+    {
+      "pmid": "42788932",
+      "title": "Effects of Different Nasal Irrigation Methods on Pain, Crying, and Procedure Times in Nasal Congestion in Infants: A Randomized Controlled Trial",
+      "journal": "Journal of emergency nursing",
+      "published": "Jan 2027",
+      "type": "Randomised trial",
+      "topic": "nose",
+      "doi": "10.1016/j.jen.2026.07.020",
+      "sort_key": "2027-01"
+    },
+    {
+      "pmid": "43250386",
+      "title": "Management of invasive fungal sinusitis in the paediatric population: A systematic review",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Dec 2026",
+      "type": "Review of several studies",
+      "topic": "nose",
+      "doi": "10.1016/j.ijporl.2026.113130",
+      "sort_key": "2026-12"
+    },
+    {
+      "pmid": "43227831",
+      "title": "Outcomes before and after the adoption of endoscopic radiofrequency-assisted adenoidectomy in children: A retrospective sequential cohort study",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Dec 2026",
+      "type": "Large cohort study",
+      "topic": "nose",
+      "doi": "10.1016/j.ijporl.2026.113124",
+      "sort_key": "2026-12"
+    },
+    {
+      "pmid": "43216352",
+      "title": "Preoperative infection burden predicts long-term post-adenotonsillar surgery infections during COVID-19 restrictions: A three-year real-world cohort study",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Dec 2026",
+      "type": "Large cohort study",
+      "topic": "sleep",
+      "doi": "10.1016/j.ijporl.2026.113109",
+      "sort_key": "2026-12"
+    },
+    {
+      "pmid": "43186926",
+      "title": "Optimal Duration of Antibiotic Treatment for Group A Streptococcal Pharyngitis in Children: A Systematic Review and Duration-Response Meta-Analysis",
+      "journal": "Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases",
+      "published": "Dec 2026",
+      "type": "Review combining several studies",
+      "topic": "sleep",
+      "doi": "10.1016/j.cmi.2026.12.007",
+      "sort_key": "2026-12"
+    },
+    {
+      "pmid": "43186687",
+      "title": "Wear Time of Hearing Aids and Cochlear Implants in Children With Hearing Loss: Recommended Use and Effect Modifiers-A Systematic Review",
+      "journal": "Journal of speech, language, and hearing research : JSLHR",
+      "published": "Dec 2026",
+      "type": "Review of several studies",
+      "topic": "ear",
+      "doi": "10.1044/2026_JSLHR-26-00055",
+      "sort_key": "2026-12"
+    },
+    {
+      "pmid": "43172768",
+      "title": "Long-term surgery rates after intranasal sprays for sleep-disordered breathing in children: long-term follow-up of a randomised clinical trial",
+      "journal": "Archives of disease in childhood",
+      "published": "Dec 2026",
+      "type": "Randomised trial",
+      "topic": "sleep",
+      "doi": "10.1136/archdischild-2026-330733",
+      "sort_key": "2026-12"
+    },
+    {
+      "pmid": "43145125",
+      "title": "BiZact™ versus cold steel dissection tonsillectomy in children and adolescents: A randomized pilot trial",
+      "journal": "European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery",
+      "published": "Dec 2026",
+      "type": "Randomised trial",
+      "topic": "sleep",
+      "doi": "10.1007/s00405-026-10863-z",
+      "sort_key": "2026-12"
+    },
+    {
+      "pmid": "43117012",
+      "title": "Association between travel distance and complications following day-case paediatric tonsillectomy: a two-year retrospective cohort study in Northeast Scotland",
+      "journal": "The Journal of laryngology and otology",
+      "published": "Dec 2026",
+      "type": "Large cohort study",
+      "topic": "sleep",
+      "doi": "10.1017/S0022215126106987",
+      "sort_key": "2026-12"
+    },
+    {
+      "pmid": "43116509",
+      "title": "Longitudinal Resource Utilisation in Paediatric Otitis Media: 12-Month Results From a Pragmatic Trial",
+      "journal": "Journal of evaluation in clinical practice",
+      "published": "Dec 2026",
+      "type": "Randomised trial",
+      "topic": "ear",
+      "doi": "10.1111/jep.70699",
+      "sort_key": "2026-12"
+    },
+    {
+      "pmid": "42981808",
+      "title": "Association between exposure to gaseous air pollutants and the risk of allergic rhinitis in children and adolescents: A meta-analysis",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Dec 2026",
+      "type": "Review combining several studies",
+      "topic": "nose",
+      "doi": "10.1016/j.ijporl.2026.113068",
+      "sort_key": "2026-12"
+    },
+    {
+      "pmid": "42950530",
+      "title": "Evaluating the usefulness and reporting quality of randomized clinical trials for pediatric tonsillectomy pharmacologic interventions: A systematic assessment",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Dec 2026",
+      "type": "Review of several studies",
+      "topic": "sleep",
+      "doi": "10.1016/j.ijporl.2026.113061",
+      "sort_key": "2026-12"
+    },
+    {
+      "pmid": "42896391",
+      "title": "Short-acting versus long-acting tympanostomy tubes in the paediatric population: a systematic review and meta-analysis of duration in-situ and complications",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Dec 2026",
+      "type": "Review combining several studies",
+      "topic": "ear",
+      "doi": "10.1016/j.ijporl.2026.113063",
+      "sort_key": "2026-12"
+    },
+    {
+      "pmid": "42725682",
+      "title": "Effect of Thermal Softening of Endotracheal Tubes on Perioperative Respiratory Adverse Events in Children Undergoing Adenotonsillectomy: A Randomized Controlled Trial",
+      "journal": "Paediatric anaesthesia",
+      "published": "Dec 2026",
+      "type": "Randomised trial",
+      "topic": "sleep",
+      "doi": "10.1002/pan.70312",
+      "sort_key": "2026-12"
+    },
+    {
+      "pmid": "42606018",
+      "title": "In-Office Tympanostomy Tube Placement in Awake Pediatric Patients: A Meta-analysis of Proportions",
+      "journal": "Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery",
+      "published": "Dec 2026",
+      "type": "Review combining several studies",
+      "topic": "ear",
+      "doi": "10.1002/ohn.70389",
+      "sort_key": "2026-12"
+    },
+    {
+      "pmid": "42605994",
+      "title": "Isolated Adenoidectomy for Pediatric Sleep-Disordered Breathing: A Systematic Review and Meta-analysis",
+      "journal": "Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery",
+      "published": "Dec 2026",
+      "type": "Review combining several studies",
+      "topic": "sleep",
+      "doi": "10.1002/ohn.70387",
+      "sort_key": "2026-12"
+    },
+    {
+      "pmid": "42552999",
+      "title": "Practice Variation in Antibiotic Duration for Acute Otitis Media in Children Aged 2 to 5 Years: Five Versus 7 Days in a Multicenter Pediatric Cohort",
+      "journal": "Pediatric emergency care",
+      "published": "Dec 2026",
+      "type": "Large cohort study",
+      "topic": "ear",
+      "doi": "10.1097/PEC.0000000000003670",
+      "sort_key": "2026-12"
+    },
+    {
+      "pmid": "43144306",
+      "title": "A prospective cohort study of Streptococcus pyogenes sore throat among Australian children: preparation for future vaccine trials",
+      "journal": "The Lancet regional health. Western Pacific",
+      "published": "Nov 2026",
+      "type": "Large cohort study",
+      "topic": "sleep",
+      "doi": "10.1016/j.lanwpc.2026.102007",
+      "sort_key": "2026-11"
+    },
+    {
+      "pmid": "43118640",
+      "title": "Bifidobacterium longum subspecies infantis CCFM1192 alleviates allergic rhinitis with symptom improvement-associated gut microbiota remodeling and butyrate metabolic manifestations: A randomized, double-blind, placebo-controlled trial",
+      "journal": "Clinical nutrition (Edinburgh, Scotland)",
+      "published": "Nov 2026",
+      "type": "Randomised trial",
+      "topic": "nose",
+      "doi": "10.1016/j.clnu.2026.106858",
+      "sort_key": "2026-11"
+    },
+    {
+      "pmid": "43081534",
+      "title": "Loss to Diagnostic Follow-Up After Universal Newborn Hearing Screening in Well Infants: A Cohort Study",
+      "journal": "International journal of neonatal screening",
+      "published": "Nov 2026",
+      "type": "Large cohort study",
+      "topic": "ear",
+      "doi": "10.3390/ijns12040102",
+      "sort_key": "2026-11"
+    },
+    {
+      "pmid": "43026354",
+      "title": "Risks and medico-legal aspects of pediatric tonsillectomy: a comprehensive and systematic review",
+      "journal": "European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery",
+      "published": "Nov 2026",
+      "type": "Review of several studies",
+      "topic": "sleep",
+      "doi": "10.1007/s00405-026-10779-8",
+      "sort_key": "2026-11"
+    },
+    {
+      "pmid": "43015525",
+      "title": "Topical 15% trichloroacetic acid versus silver nitrate cauterization in the management of idiopathic childhood epistaxis: a prospective randomized clinical trial",
+      "journal": "European journal of pediatrics",
+      "published": "Nov 2026",
+      "type": "Randomised trial",
+      "topic": "nose",
+      "doi": "10.1007/s00431-026-07483-4",
+      "sort_key": "2026-11"
+    },
+    {
+      "pmid": "43014718",
+      "title": "Does Montelukast Decrease Post-Adenotonsillectomy Pain in Children? A Randomized Controlled Trial",
+      "journal": "The Laryngoscope",
+      "published": "Nov 2026",
+      "type": "Randomised trial",
+      "topic": "sleep",
+      "doi": "10.1002/lary.71047",
+      "sort_key": "2026-11"
+    },
+    {
+      "pmid": "42982504",
+      "title": "Perioperative respiratory adverse events in children undergoing adenotonsillectomy with laryngeal mask airway versus endotracheal tube ventilation: multicentre, randomised controlled trial",
+      "journal": "BMJ (Clinical research ed.)",
+      "published": "Nov 2026",
+      "type": "Randomised trial",
+      "topic": "sleep",
+      "doi": "10.1136/bmj-2026-101019",
+      "sort_key": "2026-11"
+    },
+    {
+      "pmid": "42970454",
+      "title": "An Exploratory Study of Image-Guided Cochlear Implant Intervention on Articulation and Phonological Processing in Children With Speech Sound Disorders",
+      "journal": "American journal of speech-language pathology",
+      "published": "Nov 2026",
+      "type": "Randomised trial",
+      "topic": "ear",
+      "doi": "10.1044/2026_AJSLP-26-00124",
+      "sort_key": "2026-11"
+    },
+    {
+      "pmid": "42900198",
+      "title": "Outcome of myringoplasty and type 1 tympanoplasty in children: a systematic review and meta-analysis",
+      "journal": "European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery",
+      "published": "Nov 2026",
+      "type": "Review combining several studies",
+      "topic": "ear",
+      "doi": "10.1007/s00405-026-10712-z",
+      "sort_key": "2026-11"
+    },
+    {
+      "pmid": "42867519",
+      "title": "[Chances and challenges in the prevention and treatment of early childhood hearing loss: the AWMF guideline on congenital CMV infection]",
+      "journal": "HNO",
+      "published": "Nov 2026",
+      "type": "Guideline",
+      "topic": "ear",
+      "doi": "10.1007/s00106-026-01809-2",
+      "sort_key": "2026-11"
+    },
+    {
+      "pmid": "42843159",
+      "title": "Short-term nasal decongestant as bridge therapy with intranasal corticosteroids in children with persistent allergic rhinitis: A randomized controlled trial",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Nov 2026",
+      "type": "Randomised trial",
+      "topic": "nose",
+      "doi": "10.1016/j.ijporl.2026.113036",
+      "sort_key": "2026-11"
+    },
+    {
+      "pmid": "42830011",
+      "title": "Automated pure tone audiometry (PTA) in the assessment of hearing loss in pediatric populations: A systematic review and meta-analysis of diagnostic test accuracy studies",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Nov 2026",
+      "type": "Review combining several studies",
+      "topic": "ear",
+      "doi": "10.1016/j.ijporl.2026.113020",
+      "sort_key": "2026-11"
+    },
+    {
+      "pmid": "42828823",
+      "title": "Perioperative complications in children with obesity undergoing adenotonsillectomy: A systematic review",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Nov 2026",
+      "type": "Review of several studies",
+      "topic": "sleep",
+      "doi": "10.1016/j.ijporl.2026.113038",
+      "sort_key": "2026-11"
+    },
+    {
+      "pmid": "42828822",
+      "title": "Non-usage rates after paediatric cochlear implantation: A systematic review and meta-analysis",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Nov 2026",
+      "type": "Review combining several studies",
+      "topic": "ear",
+      "doi": "10.1016/j.ijporl.2026.113033",
+      "sort_key": "2026-11"
+    },
+    {
+      "pmid": "42762557",
+      "title": "Prenatal maternal stress and the risk of allergic rhinitis in offspring: A systematic review and meta-analysis",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Nov 2026",
+      "type": "Review combining several studies",
+      "topic": "nose",
+      "doi": "10.1016/j.ijporl.2026.113021",
+      "sort_key": "2026-11"
+    },
+    {
+      "pmid": "42867255",
+      "title": "Pediatric Laryngopharyngeal Reflux Disease and Otitis Media With Effusion: A Systematic Review and Meta-Analysis",
+      "journal": "Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery",
+      "published": "Oct 2026",
+      "type": "Review combining several studies",
+      "topic": "ear",
+      "doi": "10.1002/ohn.70488",
+      "sort_key": "2026-10"
+    },
+    {
+      "pmid": "42832432",
+      "title": "Progressive Hearing Loss in Childhood: A Prognostic Factor Systematic Review",
+      "journal": "Audiology & neuro-otology",
+      "published": "Oct 2026",
+      "type": "Review of several studies",
+      "topic": "ear",
+      "doi": "10.1159/aud/abnag013",
+      "sort_key": "2026-10"
+    },
+    {
+      "pmid": "42747526",
+      "title": "Efficacy and safety of seawater-based nasal irrigation on nasal congestion in infants and toddlers with common cold: a randomized controlled trial",
+      "journal": "European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery",
+      "published": "Oct 2026",
+      "type": "Randomised trial",
+      "topic": "nose",
+      "doi": "10.1007/s00405-026-10615-z",
+      "sort_key": "2026-10"
+    },
+    {
+      "pmid": "42673792",
+      "title": "Caregiver-reported short-term effect and quality of life improvements after tympanostomy tube insertion in children with chronic otitis media with effusion",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Oct 2026",
+      "type": "Randomised trial",
+      "topic": "ear",
+      "doi": "10.1016/j.ijporl.2026.112987",
+      "sort_key": "2026-10"
+    },
+    {
+      "pmid": "42664578",
+      "title": "Adjunctive pillar suturing or pharyngoplasty in pediatric adenotonsillectomy for obstructive sleep apnea: A systematic review and meta-analysis",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Oct 2026",
+      "type": "Review combining several studies",
+      "topic": "sleep",
+      "doi": "10.1016/j.ijporl.2026.112995",
+      "sort_key": "2026-10"
+    },
+    {
+      "pmid": "42641450",
+      "title": "Intracapsular tonsillectomy/tonsillotomy for severe pediatric obstructive sleep apnea A PRISMA-based systematic review and exploratory meta-analytic synthesis of full-text articles",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Oct 2026",
+      "type": "Review combining several studies",
+      "topic": "sleep",
+      "doi": "10.1016/j.ijporl.2026.112991",
+      "sort_key": "2026-10"
+    },
+    {
+      "pmid": "42628447",
+      "title": "Neurocognitive deficits in children with polysomnographically confirmed obstructive sleep apnea: A systematic review and meta-analysis",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Oct 2026",
+      "type": "Review combining several studies",
+      "topic": "sleep",
+      "doi": "10.1016/j.ijporl.2026.112989",
+      "sort_key": "2026-10"
+    },
+    {
+      "pmid": "42612313",
+      "title": "The efficacy of oral montelukast versus intranasal fluticasone furoate in reducing the severity of pediatric sleep-disordered breathing: A randomized clinical trial",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Oct 2026",
+      "type": "Randomised trial",
+      "topic": "sleep",
+      "doi": "10.1016/j.ijporl.2026.112971",
+      "sort_key": "2026-10"
+    },
+    {
+      "pmid": "42421252",
+      "title": "Adenotonsillectomy for children with mild sleep-disordered breathing: who benefits?",
+      "journal": "Sleep",
+      "published": "Oct 2026",
+      "type": "Randomised trial",
+      "topic": "sleep",
+      "doi": "10.1093/sleep/zsag169",
+      "sort_key": "2026-10"
+    },
+    {
+      "pmid": "43212618",
+      "title": "Contemporary recovery following pediatric powered intracapsular tonsillectomy: a 12-year cohort study",
+      "journal": "Perioperative medicine (London, England)",
+      "published": "Sep 2026",
+      "type": "Large cohort study",
+      "topic": "sleep",
+      "doi": "10.1186/s13741-026-00748-4",
+      "sort_key": "2026-09"
+    },
+    {
+      "pmid": "43099513",
+      "title": "Prevalence and risk factors of allergic rhinitis in Chinese children: a systematic review and meta-analysis",
+      "journal": "BMC pediatrics",
+      "published": "Sep 2026",
+      "type": "Review combining several studies",
+      "topic": "nose",
+      "doi": "10.1186/s12887-026-07590-z",
+      "sort_key": "2026-09"
+    },
+    {
+      "pmid": "42960322",
+      "title": "Cochlear Implants Versus Hearing Aids in Children With Auditory Neuropathy Spectrum Disorder: A Systematic Review",
+      "journal": "Cureus",
+      "published": "Sep 2026",
+      "type": "Review of several studies",
+      "topic": "ear",
+      "doi": "10.7759/cureus.117160",
+      "sort_key": "2026-09"
+    },
+    {
+      "pmid": "42921118",
+      "title": "Effectiveness of Saline Nasal Irrigation in the Treatment of Rhinosinusitis and Allergic Rhinitis in Pediatric Patients: A Systematic Review",
+      "journal": "Cureus",
+      "published": "Sep 2026",
+      "type": "Review of several studies",
+      "topic": "nose",
+      "doi": "10.7759/cureus.116769",
+      "sort_key": "2026-09"
+    },
+    {
+      "pmid": "42816853",
+      "title": "Skeletal displacements and upper airway changes following tooth-borne and tooth-bone-borne rapid palatal expansion in adolescents: secondary analysis of a randomized clinical trial",
+      "journal": "BMC oral health",
+      "published": "Sep 2026",
+      "type": "Randomised trial",
+      "topic": "nose",
+      "doi": "10.1186/s12903-026-09784-4",
+      "sort_key": "2026-09"
+    },
+    {
+      "pmid": "42808640",
+      "title": "Post-tonsillectomy Respiratory Complications in Children With Obesity: Systematic Review and Meta-analysis",
+      "journal": "Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery",
+      "published": "Sep 2026",
+      "type": "Review combining several studies",
+      "topic": "sleep",
+      "doi": "10.1002/ohn.70455",
+      "sort_key": "2026-09"
+    },
+    {
+      "pmid": "42776771",
+      "title": "Rehabilitation Strategies for Pediatric Single-Sided Deafness, Including Children with Asymmetric Hearing Loss: A Systematic Review",
+      "journal": "Audiology research",
+      "published": "Sep 2026",
+      "type": "Review of several studies",
+      "topic": "ear",
+      "doi": "10.3390/audiolres16050129",
+      "sort_key": "2026-09"
+    },
+    {
+      "pmid": "42747120",
+      "title": "Biologics in pediatric chronic rhinosinusitis with nasal polyps: A systematic review of efficacy and safety",
+      "journal": "Pediatric allergy and immunology : official publication of the European Society of Pediatric Allergy and Immunology",
+      "published": "Sep 2026",
+      "type": "Review of several studies",
+      "topic": "nose",
+      "doi": "10.1111/pai.70451",
+      "sort_key": "2026-09"
+    },
+    {
+      "pmid": "42699972",
+      "title": "The Orthodontist in Pediatric Sleep-Disordered Breathing: A Systematic Review and Clinical Practice Framework",
+      "journal": "Cureus",
+      "published": "Sep 2026",
+      "type": "Review of several studies",
+      "topic": "sleep",
+      "doi": "10.7759/cureus.115795",
+      "sort_key": "2026-09"
+    },
+    {
+      "pmid": "42698146",
+      "title": "Family expectations regarding cochlear implant use in children and adolescents: a systematic review and meta-analysis",
+      "journal": "Cochlear implants international",
+      "published": "Sep 2026",
+      "type": "Review combining several studies",
+      "topic": "ear",
+      "doi": "10.1080/14670100.2026.2728209",
+      "sort_key": "2026-09"
+    },
+    {
+      "pmid": "42693329",
+      "title": "Preventing otitis media and respiratory tract infections with the oral probiotic Streptococcus salivarius K12",
+      "journal": "European journal of pediatrics",
+      "published": "Sep 2026",
+      "type": "Randomised trial",
+      "topic": "ear",
+      "doi": "10.1007/s00431-026-07379-3",
+      "sort_key": "2026-09"
+    },
+    {
+      "pmid": "42686450",
+      "title": "Limitations of the Apnea-Hypopnea Index in pediatric obstructive sleep apnea. A critical review: Toward a multiparametric approach",
+      "journal": "European annals of otorhinolaryngology, head and neck diseases",
+      "published": "Sep 2026",
+      "type": "Review of several studies",
+      "topic": "sleep",
+      "doi": "10.1016/j.anorl.2026.08.005",
+      "sort_key": "2026-09"
+    },
+    {
+      "pmid": "42579992",
+      "title": "Efficacy and safety of nasal saline irrigation for allergic rhinitis in children and adolescents: A systematic review and meta-analysis with GRADE assessment",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Sep 2026",
+      "type": "Review combining several studies",
+      "topic": "nose",
+      "doi": "10.1016/j.ijporl.2026.112973",
+      "sort_key": "2026-09"
+    },
+    {
+      "pmid": "42503260",
+      "title": "Efficacy and safety of press-needle therapy for allergic rhinitis in children: A systematic review and meta-analysis",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Sep 2026",
+      "type": "Review combining several studies",
+      "topic": "nose",
+      "doi": "10.1016/j.ijporl.2026.112954",
+      "sort_key": "2026-09"
+    },
+    {
+      "pmid": "42490074",
+      "title": "Postoperative Oral Dexamethasone and Pediatric Tonsillectomy Morbidity: A Randomized Clinical Trial",
+      "journal": "JAMA otolaryngology-- head & neck surgery",
+      "published": "Sep 2026",
+      "type": "Randomised trial",
+      "topic": "sleep",
+      "doi": "10.1001/jamaoto.2026.1910",
+      "sort_key": "2026-09"
+    },
+    {
+      "pmid": "42472949",
+      "title": "Safety and efficacy of ciprofloxacin in the management of pediatric post-tympanostomy tube otorrhea: a systematic review and meta-analysis",
+      "journal": "European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery",
+      "published": "Sep 2026",
+      "type": "Review combining several studies",
+      "topic": "ear",
+      "doi": "10.1007/s00405-026-10396-5",
+      "sort_key": "2026-09"
+    },
+    {
+      "pmid": "42456373",
+      "title": "\"Impact of adenotonsillectomy or adenoidectomy on dentofacial development of children with obstructed sleep disordered breathing - Systematic review\"",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Sep 2026",
+      "type": "Review of several studies",
+      "topic": "sleep",
+      "doi": "10.1016/j.ijporl.2026.112923",
+      "sort_key": "2026-09"
+    },
+    {
+      "pmid": "43073879",
+      "title": "Prolonged use of personal listening devices and hearing loss: a systematic review and meta-analysis",
+      "journal": "BMC public health",
+      "published": "Aug 2026",
+      "type": "Review combining several studies",
+      "topic": "ear",
+      "doi": "10.1186/s12889-026-29110-5",
+      "sort_key": "2026-08"
+    },
+    {
+      "pmid": "42732626",
+      "title": "Systematic Review: Pediatric Patulous Eustachian Tube Dysfunction-An Underestimated Entity in Otolaryngology",
+      "journal": "The journal of international advanced otology",
+      "published": "Aug 2026",
+      "type": "Review of several studies",
+      "topic": "ear",
+      "doi": "10.65717/iao.2026.252127",
+      "sort_key": "2026-08"
+    },
+    {
+      "pmid": "42661570",
+      "title": "Home-testing devices for diagnosing obstructive sleep apnoea hypopnoea syndrome - a systematic review and economic evaluation",
+      "journal": "Health technology assessment (Winchester, England)",
+      "published": "Aug 2026",
+      "type": "Review of several studies",
+      "topic": "sleep",
+      "doi": "10.3310/GJJS3014",
+      "sort_key": "2026-08"
+    },
+    {
+      "pmid": "42645485",
+      "title": "Dentofacial Orthopedic Treatment vs. Adenotonsillectomy in Children with Mild to Moderate OSA and Mandibular Retrognathia: A Randomized Controlled Trial",
+      "journal": "Dentistry journal",
+      "published": "Aug 2026",
+      "type": "Randomised trial",
+      "topic": "sleep",
+      "doi": "10.3390/dj14080511",
+      "sort_key": "2026-08"
+    },
+    {
+      "pmid": "42596864",
+      "title": "Efficacy and safety of oral treatments for allergic rhinitis in children: A network meta-analysis",
+      "journal": "Pediatric allergy and immunology : official publication of the European Society of Pediatric Allergy and Immunology",
+      "published": "Aug 2026",
+      "type": "Review combining several studies",
+      "topic": "nose",
+      "doi": "10.1111/pai.70431",
+      "sort_key": "2026-08"
+    },
+    {
+      "pmid": "42592875",
+      "title": "Watchful Waiting Compared With Immediate Antibiotics for Urban Aboriginal and Torres Strait Islander Children With Uncomplicated Acute Otitis Media (WATCH): A Non-Inferiority Randomised Controlled Trial",
+      "journal": "The Medical journal of Australia",
+      "published": "Aug 2026",
+      "type": "Randomised trial",
+      "topic": "ear",
+      "doi": "10.5694/mja2.70260",
+      "sort_key": "2026-08"
+    },
+    {
+      "pmid": "42566772",
+      "title": "Cost-effectiveness of hearing screening in preschool children: a systematic review",
+      "journal": "International journal of audiology",
+      "published": "Aug 2026",
+      "type": "Review of several studies",
+      "topic": "ear",
+      "doi": "10.1080/14992027.2026.2709495",
+      "sort_key": "2026-08"
+    },
+    {
+      "pmid": "42525886",
+      "title": "Quality of Life in Children With Cochlear Implants: A Systematic Review and Meta-Analysis of Different Quality of Life Domains",
+      "journal": "Journal of speech, language, and hearing research : JSLHR",
+      "published": "Aug 2026",
+      "type": "Review combining several studies",
+      "topic": "ear",
+      "doi": "10.1044/2026_JSLHR-25-00417",
+      "sort_key": "2026-08"
+    },
+    {
+      "pmid": "42466881",
+      "title": "Assessment of Bacterial Pathogens in Young Children with Acute Otitis Media: A Prospective Cohort Study in Western Pennsylvania, 2019-2023",
+      "journal": "Journal of the Pediatric Infectious Diseases Society",
+      "published": "Aug 2026",
+      "type": "Large cohort study",
+      "topic": "ear",
+      "doi": "10.1093/jpids/piag059",
+      "sort_key": "2026-08"
+    },
+    {
+      "pmid": "42442127",
+      "title": "Balloon dilation of the eustachian tube in pediatric patients: A systematic review and meta-analysis of functional, audiological, and safety outcomes",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Aug 2026",
+      "type": "Review combining several studies",
+      "topic": "ear",
+      "doi": "10.1016/j.ijporl.2026.112931",
+      "sort_key": "2026-08"
+    },
+    {
+      "pmid": "42424679",
+      "title": "The effectiveness of theory of mind intervention in Persian-speaking 5-7-year-old children using hearing aids and cochlear implants: A randomized controlled trial",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Aug 2026",
+      "type": "Randomised trial",
+      "topic": "ear",
+      "doi": "10.1016/j.ijporl.2026.112928",
+      "sort_key": "2026-08"
+    },
+    {
+      "pmid": "42398383",
+      "title": "Tranexamic acid and beyond: A systematic review of pediatric post-tonsillectomy hemorrhage protocols and introduction of a universal management guideline",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Aug 2026",
+      "type": "Review of several studies",
+      "topic": "sleep",
+      "doi": "10.1016/j.ijporl.2026.112918",
+      "sort_key": "2026-08"
+    },
+    {
+      "pmid": "42592027",
+      "title": "Participation of children with obstructive sleep apnea in clinical trials: a systematic review of barriers and interventions",
+      "journal": "Translational pediatrics",
+      "published": "Jul 2026",
+      "type": "Review of several studies",
+      "topic": "sleep",
+      "doi": "10.21037/tp-2026-0399",
+      "sort_key": "2026-07"
+    },
+    {
+      "pmid": "42548225",
+      "title": "The Impact of Adenotonsillectomy on Respiratory Tract Infections in Pediatric Patients: A Comparative Study Using a Korean Nationwide Population-Based Cohort",
+      "journal": "Journal of rhinology : official journal of the Korean Rhinologic Society",
+      "published": "Jul 2026",
+      "type": "Large cohort study",
+      "topic": "sleep",
+      "doi": "10.18787/jr.2026.00011",
+      "sort_key": "2026-07"
+    },
+    {
+      "pmid": "42517975",
+      "title": "Upper airway dimensions in pediatric obstructive sleep-disordered breathing: a systematic review and meta-analysis",
+      "journal": "Sleep & breathing = Schlaf & Atmung",
+      "published": "Jul 2026",
+      "type": "Review combining several studies",
+      "topic": "sleep",
+      "doi": "10.1007/s11325-026-03771-3",
+      "sort_key": "2026-07"
+    },
+    {
+      "pmid": "42515857",
+      "title": "Cochlear implant electrode insertion complication in a group of over 300 paediatric recipients",
+      "journal": "Cochlear implants international",
+      "published": "Jul 2026",
+      "type": "Review of several studies",
+      "topic": "ear",
+      "doi": "10.1080/14670100.2026.2686528",
+      "sort_key": "2026-07"
+    },
+    {
+      "pmid": "42509917",
+      "title": "Allergic Rhinitis and Allergic Sensitization in Pediatric Otitis Media with Effusion: A Systematic Review and Meta-Analysis with Narrative Synthesis of Eustachian Tube Dysfunction",
+      "journal": "Children (Basel, Switzerland)",
+      "published": "Jul 2026",
+      "type": "Review combining several studies",
+      "topic": "nose",
+      "doi": "10.3390/children13070892",
+      "sort_key": "2026-07"
+    },
+    {
+      "pmid": "42477597",
+      "title": "Incidence and risk factors of pediatric post-tonsillectomy hemorrhage: a systematic review and meta-analysis",
+      "journal": "BMC pediatrics",
+      "published": "Jul 2026",
+      "type": "Review combining several studies",
+      "topic": "sleep",
+      "doi": "10.1186/s12887-026-07353-w",
+      "sort_key": "2026-07"
+    },
+    {
+      "pmid": "42429555",
+      "title": "Prevalence of Sleep-Disordered Breathing in Cleft-Affected Children: A Systematic Review and Meta-Analysis",
+      "journal": "The Cleft palate-craniofacial journal : official publication of the American Cleft Palate-Craniofacial Association",
+      "published": "Jul 2026",
+      "type": "Review combining several studies",
+      "topic": "sleep",
+      "doi": "10.1177/10556656261465477",
+      "sort_key": "2026-07"
+    },
+    {
+      "pmid": "42414790",
+      "title": "Progression of mild sleep-disordered breathing in children managed with watchful waiting",
+      "journal": "Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine",
+      "published": "Jul 2026",
+      "type": "Randomised trial",
+      "topic": "sleep",
+      "doi": "10.1007/s44470-026-00082-y",
+      "sort_key": "2026-07"
+    },
+    {
+      "pmid": "42437310",
+      "title": "Comparison of the Efficacy of Different Doses of Glucocorticoid Nasal Spray Combined with Loratadine in the Treatment of Rhinitis in Children: A Randomized Clinical Trial",
+      "journal": "Iranian journal of allergy, asthma, and immunology",
+      "published": "Jun 2026",
+      "type": "Randomised trial",
+      "topic": "nose",
+      "doi": "",
+      "sort_key": "2026-06"
+    },
+    {
+      "pmid": "41524934",
+      "title": "Association between mouth breathing and pediatric obstructive sleep apnea: a systematic review",
+      "journal": "European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery",
+      "published": "Feb 2026",
+      "type": "Review of several studies",
+      "topic": "sleep",
+      "doi": "10.1007/s00405-025-09999-1",
+      "sort_key": "2026-02"
+    },
+    {
+      "pmid": "43178887",
+      "title": "Is secondary post-tonsillectomy hemorrhage an infectious event? Infectious and inflammatory factors in children: a systematic review",
+      "journal": "Frontiers in pediatrics",
+      "published": "2026",
+      "type": "Review of several studies",
+      "topic": "sleep",
+      "doi": "10.3389/fped.2026.2019307",
+      "sort_key": "2026-00"
+    },
+    {
+      "pmid": "43094547",
+      "title": "Feasibility of a randomized placebo-controlled trial of short-course dexamethasone for pediatric obstructive sleep apnea",
+      "journal": "Sleep advances : a journal of the Sleep Research Society",
+      "published": "2026",
+      "type": "Randomised trial",
+      "topic": "sleep",
+      "doi": "10.1093/sleepadvances/zpag123",
+      "sort_key": "2026-00"
+    },
+    {
+      "pmid": "42976017",
+      "title": "CODEPEH Recommendations for the Prevention of Noise-Induced Hearing Loss in the Pediatric Age Group",
+      "journal": "Noise & health",
+      "published": "2026",
+      "type": "Guideline",
+      "topic": "ear",
+      "doi": "10.4103/nah.nah_104_26",
+      "sort_key": "2026-00"
+    },
+    {
+      "pmid": "42921742",
+      "title": "Factors Associated With Parental Refusal of Pediatric Cochlear Implantation: A Retrospective Cohort Study",
+      "journal": "Journal of otolaryngology - head & neck surgery = Le Journal d'oto-rhino-laryngologie et de chirurgie cervico-faciale",
+      "published": "2026",
+      "type": "Large cohort study",
+      "topic": "ear",
+      "doi": "10.1177/19160216261485554",
+      "sort_key": "2026-00"
+    },
+    {
+      "pmid": "42891259",
+      "title": "Effect of Oliceridine on Early Postoperative Recovery in Children Undergoing Adenotonsillectomy: A Prospective, Double-Blind, Randomized Controlled Trial",
+      "journal": "Drug design, development and therapy",
+      "published": "2026",
+      "type": "Randomised trial",
+      "topic": "sleep",
+      "doi": "10.2147/DDDT.S634139",
+      "sort_key": "2026-00"
+    },
+    {
+      "pmid": "42876905",
+      "title": "Changes in parent-rated attention-deficit/hyperactivity disorder symptom scores and sleep parameters during individualized multidisciplinary clinical management in children with comorbid obstructive sleep apnea: a prospective cohort study in Vietnam",
+      "journal": "Frontiers in surgery",
+      "published": "2026",
+      "type": "Large cohort study",
+      "topic": "sleep",
+      "doi": "10.3389/fsurg.2026.1941040",
+      "sort_key": "2026-00"
+    },
+    {
+      "pmid": "42855124",
+      "title": "Awake versus deep airway device removal in pediatric tonsillectomy: a systematic review and meta-analysis",
+      "journal": "Brazilian journal of anesthesiology (Elsevier)",
+      "published": "2026",
+      "type": "Review combining several studies",
+      "topic": "sleep",
+      "doi": "10.1016/j.bjane.2026.844840",
+      "sort_key": "2026-00"
+    },
+    {
+      "pmid": "42774242",
+      "title": "Non-pharmacological therapy for pediatric adenoid hypertrophy: a systematic review and network meta-analysis",
+      "journal": "Frontiers in pediatrics",
+      "published": "2026",
+      "type": "Review combining several studies",
+      "topic": "nose",
+      "doi": "10.3389/fped.2026.1789855",
+      "sort_key": "2026-00"
+    },
+    {
+      "pmid": "42769384",
+      "title": "Risk factors for allergic rhinitis in children: an umbrella review of systematic review and meta-analysis",
+      "journal": "Frontiers in immunology",
+      "published": "2026",
+      "type": "Review combining several studies",
+      "topic": "nose",
+      "doi": "10.3389/fimmu.2026.1849271",
+      "sort_key": "2026-00"
+    },
+    {
+      "pmid": "42764928",
+      "title": "Mechanistic Insights into the Role of Adenoid Hypertrophy and Chronic Adenoiditis in the Pathogenesis of Pediatric Chronic Rhinosinusitis: A Systematic Review",
+      "journal": "Iranian journal of otorhinolaryngology",
+      "published": "2026",
+      "type": "Review of several studies",
+      "topic": "nose",
+      "doi": "10.22038/ijorl.2026.97252.4200",
+      "sort_key": "2026-00"
+    },
+    {
+      "pmid": "42751577",
+      "title": "Trends in Tympanostomy Tube Insertion Among Children Aged 0-12 Years: A Register-Based Cohort Study in Denmark (2003-2023)",
+      "journal": "Clinical epidemiology",
+      "published": "2026",
+      "type": "Large cohort study",
+      "topic": "ear",
+      "doi": "10.2147/CLEP.S619479",
+      "sort_key": "2026-00"
+    },
+    {
+      "pmid": "42643288",
+      "title": "Association between childhood tonsillectomy and increased risk of autoimmune disease: a nationwide population-based cohort study",
+      "journal": "Frontiers in medicine",
+      "published": "2026",
+      "type": "Large cohort study",
+      "topic": "sleep",
+      "doi": "10.3389/fmed.2026.1892240",
+      "sort_key": "2026-00"
+    },
+    {
+      "pmid": "42624030",
+      "title": "Adenotonsillectomy in children with sickle cell disease: a systematic review",
+      "journal": "American journal of otolaryngology",
+      "published": "2026",
+      "type": "Review of several studies",
+      "topic": "sleep",
+      "doi": "10.1016/j.amjoto.2026.104905",
+      "sort_key": "2026-00"
+    },
+    {
+      "pmid": "42549919",
+      "title": "Low-temperature plasma adenoidectomy versus conservative treatment for children with adenoid hypertrophy and allergic rhinitis: A non-randomized observational study",
+      "journal": "Science progress",
+      "published": "2026",
+      "type": "Randomised trial",
+      "topic": "nose",
+      "doi": "10.1177/00368504261475771",
+      "sort_key": "2026-00"
+    },
+    {
+      "pmid": "42548684",
+      "title": "The efficacy of tonsillectomy in the management of PFAPA syndrome: a systematic review and meta-analysis",
+      "journal": "Frontiers in surgery",
+      "published": "2026",
+      "type": "Review combining several studies",
+      "topic": "sleep",
+      "doi": "10.3389/fsurg.2026.1825542",
+      "sort_key": "2026-00"
+    },
+    {
+      "pmid": "42492315",
+      "title": "Delayed hearing loss in congenital cytomegalovirus infection: systematic review and meta-analysis",
+      "journal": "Brazilian journal of otorhinolaryngology",
+      "published": "2026",
+      "type": "Review combining several studies",
+      "topic": "ear",
+      "doi": "10.1016/j.bjorl.2026.101864",
+      "sort_key": "2026-00"
+    }
+  ],
+  "retracted": [
+    {
+      "pmid": "36473255",
+      "title": "Outcomes and considerations in children with developmental delay undergoing tonsillectomy",
+      "journal": "International journal of pediatric otorhinolaryngology",
+      "published": "Jan 2023",
+      "type": "",
+      "topic": "sleep",
+      "doi": "10.1016/j.ijporl.2022.111393",
+      "sort_key": "2023-01",
+      "notice_pmid": "38378401"
+    },
+    {
+      "pmid": "35693255",
+      "title": "Effect of Traditional Chinese Medicine on Allergic Rhinitis in Children under Data Mining",
+      "journal": "Computational and mathematical methods in medicine",
+      "published": "2022",
+      "type": "",
+      "topic": "nose",
+      "doi": "10.1155/2022/7007370",
+      "sort_key": "2022-00",
+      "notice_pmid": "37503395"
+    },
+    {
+      "pmid": "36467863",
+      "title": "Clinical Observation of Low-Temperature Plasma Knife Tonsil Adenoidectomy for Pediatric Snoring and Analysis of Influencing Factors",
+      "journal": "Emergency medicine international",
+      "published": "2022",
+      "type": "",
+      "topic": "sleep",
+      "doi": "10.1155/2022/1691583",
+      "sort_key": "2022-00",
+      "notice_pmid": "37663079"
+    },
+    {
+      "pmid": "35911147",
+      "title": "Efficacy and Safety of Endoscopic Tympanic Membrane Catheterization Plus Ofloxacin Ear Drops in the Treatment of Secretory Otitis Media in Infants and Toddlers",
+      "journal": "Evidence-based complementary and alternative medicine : eCAM",
+      "published": "2022",
+      "type": "",
+      "topic": "ear",
+      "doi": "10.1155/2022/3732243",
+      "sort_key": "2022-00",
+      "notice_pmid": "37387822"
+    },
+    {
+      "pmid": "34971398",
+      "title": "The effect of adenotonsillectomy and rapid maxillary expansion on the upper airway in pediatric obstructive sleep apnea: a randomized crossover-controlled trial",
+      "journal": "Sleep",
+      "published": "Dec 2021",
+      "type": "Randomised trial",
+      "topic": "sleep",
+      "doi": "10.1093/sleep/zsab304",
+      "sort_key": "2021-12",
+      "notice_pmid": "36433669"
+    },
+    {
+      "pmid": "37480449",
+      "title": "Parental Competence as a Teacher in the Auditory Development of Children with Cochlear Implants",
+      "journal": "Journal of psycholinguistic research",
+      "published": "Dec 2023",
+      "type": "",
+      "topic": "ear",
+      "doi": "10.1007/s10936-023-09995-8",
+      "sort_key": "2023-12",
+      "notice_pmid": "40220031"
+    }
+  ]
+}

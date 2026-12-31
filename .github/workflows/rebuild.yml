@@ -1,0 +1,22 @@
+# Tells the website to rebuild when a new approved file arrives.
+name: rebuild website
+on:
+  push:
+    branches: [main]
+    paths: [research.json]
+  workflow_dispatch:
+permissions: {}
+concurrency: rebuild
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Wait until GitHub serves the new file, which takes up to five minutes
+        run: sleep 360
+      - name: Start the build
+        env:
+          BUILD_HOOK: ${{ secrets.BUILD_HOOK }}
+        run: |
+          if [ -z "$BUILD_HOOK" ]; then echo "::warning::BUILD_HOOK isn't set, so the site will update at its next build."; exit 0; fi
+          curl --fail --silent --show-error --retry 5 --retry-delay 30 --retry-all-errors -X POST "$BUILD_HOOK" > /dev/null
